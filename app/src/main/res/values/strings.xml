@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_description">Optional Jarvis Assistive Service: Allows Jarvis AI to read screen text on your explicit voice or tap command and perform user-initiated navigation (Back, Home, Scroll). Never clicks ads, CAPTCHAs, or rewards automatically.</string>
+    <string name="notification_channel_service_name">Jarvis Background Assistant</string>
+    <string name="notification_channel_service_desc">Persistent controls (Start, Pause, Stop) while Jarvis AI runs locally in the background.</string>
+    <string name="notification_channel_reminder_name">Jarvis Reminders</string>
+    <string name="notification_channel_reminder_desc">Offline scheduled reminders created by Jarvis AI.</string>
+    <string name="notification_listener_label">Jarvis Notification Reader</string>
+</resources>
